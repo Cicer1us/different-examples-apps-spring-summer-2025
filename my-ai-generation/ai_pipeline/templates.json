@@ -1,0 +1,16 @@
+{
+  "4th_july": {
+    "model_name": "flaglumi_4th_july_decorated_house_v1.safetensors",
+    "pic_pos_prompt": "A flaglumi house fully decorated for the 4th of July, with its entire facade completely covered by a hyper-realistic mural of the official United States flag. The flag is exactly accurate: 13 alternating red and white stripes, and a blue canton with 50 correctly arranged white stars on the top left of the facade. The flaglumi mural spans every visible part of the building\u2019s exterior, wrapping around all walls seamlessly, with the flag appearing to ripple naturally as if blown gently by the wind. Every detail including proportions, colors, and star placement matches the real U.S. flag perfectly.",
+    "pic_neg_prompt": "blank garage, blank walls",
+    "vid_pos_prompt": "best quality, 4k, HDR, a wide-angle straight-on shot of a house with intensely waving and shimmering american flag being projected on it, gusts of wind striking the american flag which is projected on house",
+    "vid_neg_prompt": "low quality, worst quality, deformed, distorted, disfigured, motion smear, motion artifacts, fused fingers, bad anatomy, weird hand, ugly"
+  },
+  "christmas": {
+    "model_name": "1",
+    "pic_pos_prompt": "2",
+    "pic_neg_prompt": "3",
+    "vid_pos_prompt": "4",
+    "vid_neg_prompt": "5"
+  }
+}

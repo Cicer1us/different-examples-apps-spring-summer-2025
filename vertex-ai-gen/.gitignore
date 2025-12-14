@@ -1,0 +1,8 @@
+venv
+.env
+.gcloudignore
+
+credentials.json
+lumenex-dce5b9943f5e.json
+**/**__pycache__/
+

@@ -1,0 +1,8 @@
+{
+  "name": "monorepo-separate-package",
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/db",
+    "apps/be"
+  ]
+}

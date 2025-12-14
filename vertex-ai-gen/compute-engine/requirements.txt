@@ -1,0 +1,6 @@
+python-dotenv
+google-genai
+flask
+pydantic==2.11.3
+fastapi[standard]
+uvicorn[standard]

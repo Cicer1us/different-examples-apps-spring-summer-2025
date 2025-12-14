@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  mongo:
+    image: mongo:6
+    container_name: mongo_container
+    restart: always
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: example
+    ports:
+      - '27020:27017'
+    command: ['mongod', '--auth', '--bind_ip', '0.0.0.0']
+    volumes:
+      - mongo_data:/data/db
+
+  # redis:
+  #   image: redis:7
+  #   container_name: redis_container
+  #   restart: always
+  #   command:
+  #     ["redis-server", "--requirepass", "eYVX7EwVmmxKPCDmwMtyKVge8oLd2t81", "--databases", "16"]
+  #   environment:
+  #     - REDIS_PASSWORD=eYVX7EwVmmxKPCDmwMtyKVge8oLd2t81
+  #   ports:
+  #     - "6379:6379"
+  #   volumes:
+  #     - redis_data:/data
+
+volumes:
+  mongo_data:
+  # redis_data:
